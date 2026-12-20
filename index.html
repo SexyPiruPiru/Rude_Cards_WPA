@@ -15,6 +15,15 @@
 <link rel="manifest" href="manifest.json">
 <link rel="stylesheet" href="style.css">
 </head>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch((err) => {
+        console.error('SW registration failed:', err);
+      });
+    });
+  }
+</script>
 <body>
 <div id="app"></div>
 <input type="file" id="imp" accept=".json,application/json" hidden>
