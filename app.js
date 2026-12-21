@@ -79,7 +79,7 @@ const ED={tab:0,target:'',q:['',''],lf:'all'};
 const ob=(a,l,c='')=>`<button class="btn out ${c}" data-a="${a}">${esc(l)}</button>`;
 
 V.home=()=>`<header class="bar"><span class="ib"></span><span></span><select class="lang" data-a="lang">${Object.entries(LANGS).map(([k,v])=>`<option value="${k}" ${k===S.lang?'selected':''}>${v.toUpperCase()}</option>`).join('')}</select></header>
-<main class="center col"><img src="icons/app_icon.png" width="80" height="80" alt=""><h2 class="logo">RUDE<br>CARDS</h2><p class="mut sp">${esc(t('subtitle').toUpperCase())}</p>
+<main class="center col"><img src="app_icon.png" width="80" height="80" alt=""><h2 class="logo">RUDE<br>CARDS</h2><p class="mut sp">${esc(t('subtitle').toUpperCase())}</p>
 <button class="btn big" data-a="setup">${esc(t('play'))}</button>${ob('editor',t('manage_cards'))}${ob('settings',t('settings'),'dimb')}${ob('rules',t('rules_btn'),'dimb')}<button class="tb" data-a="credits">${esc(t('credits_btn'))}</button></main>`;
 
 V.setup=()=>{const ad=allDecks(),n=ad.filter(d=>S.sel.has(d.id)).length;

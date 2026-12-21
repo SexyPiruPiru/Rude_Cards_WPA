@@ -10,20 +10,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="Rude Cards">
-<link rel="apple-touch-icon" href="icons/Icon-192.png">
+<link rel="apple-touch-icon" href="Icon-192.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="manifest" href="manifest.json">
 <link rel="stylesheet" href="style.css">
 </head>
-<script>
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').catch((err) => {
-        console.error('SW registration failed:', err);
-      });
-    });
-  }
-</script>
 <body>
 <div id="app"></div>
 <input type="file" id="imp" accept=".json,application/json" hidden>
