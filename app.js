@@ -6,6 +6,7 @@ const FILES=['cards_it-base','cards_it-cultura_pop','cards_en-base','cards_es-ba
 const LANGS={it:'🇮🇹 Italiano',en:'🇬🇧 English',es:'🇪🇸 Español',pt:'🇵🇹 Português',de:'🇩🇪 Deutsch'};
 const APP_URL='https://sexypirupiru.github.io/Rude_Cards_WPA/';
 const QR_SVG="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 33 33\" class=\"segno\"><path class=\"qrline\" stroke=\"#000\" d=\"M0 0.5h7m2 0h1m2 0h3m3 0h4m1 0h1m2 0h7m-33 1h1m5 0h1m1 0h1m3 0h4m1 0h1m2 0h2m1 0h1m2 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m2 0h3m3 0h1m1 0h1m5 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m4 0h3m3 0h3m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m4 0h1m1 0h5m3 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m2 0h2m1 0h1m1 0h6m2 0h1m1 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-22 1h1m1 0h1m1 0h4m1 0h1m1 0h1m1 0h1m-24 1h3m1 0h2m2 0h5m1 0h1m1 0h3m1 0h1m1 0h2m5 0h2m-31 1h5m1 0h1m3 0h2m1 0h1m2 0h3m1 0h3m2 0h2m1 0h4m-32 1h3m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m4 0h3m1 0h3m1 0h2m-31 1h1m1 0h2m1 0h2m2 0h2m2 0h1m2 0h3m5 0h2m1 0h1m1 0h1m-32 1h1m2 0h5m4 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h3m2 0h1m-33 1h2m1 0h2m3 0h3m5 0h2m4 0h5m4 0h1m-32 1h3m2 0h2m1 0h6m1 0h1m1 0h6m1 0h1m1 0h2m1 0h1m-28 1h3m2 0h4m2 0h1m1 0h2m1 0h4m3 0h2m1 0h3m-28 1h2m1 0h1m11 0h1m2 0h6m1 0h3m-31 1h2m1 0h2m2 0h1m2 0h2m5 0h1m2 0h1m2 0h2m1 0h1m1 0h2m1 0h2m-30 1h1m2 0h2m1 0h1m4 0h1m2 0h2m5 0h1m2 0h2m1 0h2m-31 1h2m7 0h1m1 0h2m1 0h1m1 0h1m1 0h2m2 0h1m4 0h1m3 0h1m-33 1h1m1 0h2m2 0h2m1 0h2m1 0h1m1 0h1m2 0h5m1 0h1m5 0h2m-31 1h1m1 0h1m4 0h3m4 0h4m2 0h2m1 0h1m1 0h2m3 0h1m1 0h1m-28 1h3m1 0h1m1 0h1m1 0h3m6 0h2m2 0h2m1 0h4m-32 1h3m1 0h1m1 0h2m1 0h1m3 0h1m5 0h1m3 0h1m1 0h1m4 0h2m-33 1h1m5 0h1m2 0h1m2 0h3m2 0h4m1 0h1m1 0h5m2 0h2m-25 1h3m2 0h1m1 0h2m1 0h2m2 0h1m1 0h1m3 0h2m1 0h1m-32 1h7m4 0h2m3 0h1m1 0h3m2 0h2m1 0h1m1 0h1m-29 1h1m5 0h1m1 0h2m3 0h1m1 0h4m2 0h1m1 0h2m3 0h4m-32 1h1m1 0h3m1 0h1m2 0h1m3 0h1m2 0h2m1 0h1m1 0h8m1 0h1m-31 1h1m1 0h3m1 0h1m1 0h2m7 0h1m1 0h2m2 0h1m3 0h1m1 0h4m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2m2 0h1m1 0h1m1 0h2m1 0h2m1 0h2m-28 1h1m5 0h1m1 0h2m1 0h1m1 0h1m3 0h1m1 0h2m2 0h6m3 0h1m-33 1h7m5 0h3m2 0h1m1 0h1m1 0h1m1 0h1m4 0h1m1 0h1\"/></svg>";
+const SKULL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C7.6 3 5 6 5 9.7c0 2.3 1.1 3.8 2.5 4.8V18a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1v-3.5c1.4-1 2.5-2.5 2.5-4.8C19 6 16.4 3 12 3z"/><circle cx="9" cy="10.5" r="1.4" fill="currentColor"/><circle cx="15" cy="10.5" r="1.4" fill="currentColor"/><path d="M10 19v-2.2M12 19v-2.2M14 19v-2.2"/></svg>';
 const S={lang:'it',decks:[],bl:[],wl:[],sel:new Set(),loading:true};
 const t=k=>(STRINGS[S.lang]||{})[k]??STRINGS.it[k]??k;
 const rnd=n=>Math.floor(Math.random()*n);
@@ -113,7 +114,7 @@ V.over=()=>{const w=G.players.find(p=>p.score>=G.target);return `<main class="ce
 
 const cardsList=k=>{const key=k?'b':'w',q=ED.q[k].trim().toLowerCase(),rows=[];
   const opts=did=>`<option value="">${esc(t('loose_label'))}</option>`+S.decks.map(d=>`<option value="${esc(d.id)}" ${d.id===did?'selected':''}>${esc(d.name)}</option>`).join('');
-  const add=(did,arr)=>arr.forEach((x,i)=>{if(!q||x.toLowerCase().includes(q))rows.push(`<div class="card ct"><select data-a="mv" data-k="${key}" data-d="${esc(did)}" data-i="${i}">${opts(did)}</select><span>${esc(x)}</span><button class="ib red" data-a="delc" data-k="${key}" data-d="${esc(did)}" data-i="${i}" aria-label="${esc(t('delete_card_tooltip'))}">🗑</button></div>`)});
+  const add=(did,arr)=>arr.forEach((x,i)=>{if(!q||x.toLowerCase().includes(q))rows.push(`<div class="card ct"><select data-a="mv" data-k="${key}" data-d="${esc(did)}" data-i="${i}">${opts(did)}</select><span>${esc(x)}</span><button class="ib red" data-a="delc" data-k="${key}" data-d="${esc(did)}" data-i="${i}" aria-label="${esc(t('delete_card_tooltip'))}">${SKULL}</button></div>`)});
   add('',S[key+'l']);S.decks.forEach(d=>add(d.id,d[key]));return rows.join('')};
 V.editor=()=>{const tb=['white_cards','black_cards','decks'];let b;
   if(ED.tab<2){const k=ED.tab;
@@ -122,13 +123,13 @@ V.editor=()=>{const tb=['white_cards','black_cards','decks'];let b;
 <input class="srch" data-in="q" placeholder="${esc(t('search_cards_hint'))}" value="${esc(ED.q[k])}"></div><div id="lst">${cardsList(k)}</div>`;
   }else b=`<div class="pad"><div class="row pl"><button class="btn" data-a="newDeck">${esc(t('new_deck_btn'))}</button>${ob('imp',t('import_file_btn'))}</div>
 <select data-a="lf"><option value="all">${esc(t('all_languages'))}</option>${Object.entries(LANGS).map(([k,v])=>`<option value="${k}" ${ED.lf===k?'selected':''}>${v}</option>`).join('')}</select>
-${S.decks.filter(d=>ED.lf==='all'||d.language===ED.lf||d.language==='all').map(d=>`<div class="card row dkr"><div><b>${esc(d.name)} [${d.language.toUpperCase()}]</b><div class="sm dim">${esc(d.description)}<br>${esc(t('black_abbr'))}: ${d.b.length} • ${esc(t('white_abbr'))}: ${d.w.length}</div></div><span><button class="ib" data-a="exp" data-id="${esc(d.id)}" aria-label="${esc(t('share_export_tooltip'))}">⤴</button><button class="ib red" data-a="deld" data-id="${esc(d.id)}" aria-label="${esc(t('delete_deck_tooltip'))}">🗑</button></span></div>`).join('')}</div>`;
+${S.decks.filter(d=>ED.lf==='all'||d.language===ED.lf||d.language==='all').map(d=>`<div class="card row dkr"><div><b>${esc(d.name)} [${d.language.toUpperCase()}]</b><div class="sm dim">${esc(d.description)}<br>${esc(t('black_abbr'))}: ${d.b.length} • ${esc(t('white_abbr'))}: ${d.w.length}</div></div><span><button class="ib" data-a="exp" data-id="${esc(d.id)}" aria-label="${esc(t('share_export_tooltip'))}">⤴</button><button class="ib red" data-a="deld" data-id="${esc(d.id)}" aria-label="${esc(t('delete_deck_tooltip'))}">${SKULL}</button></span></div>`).join('')}</div>`;
   return `${bar(t('management_title'),1,`<nav class="tabs">${tb.map((k,i)=>`<button class="${ED.tab===i?'on':''}" data-a="tab" data-i="${i}">${esc(t(k))}</button>`).join('')}</nav>`)}<main class="pg wide">${b}</main>`};
 
 V.settings=()=>`${bar(t('settings'),1)}<main class="pg"><div class="row li"><div><b>${esc(t('app_version'))}</b><div class="dim sm">1.1.0 (Rude Cards)</div></div></div><hr><h3 class="sp">${esc(t('pwa_install_title'))}</h3>
 <div class="card pad"><b>🤖 ${esc(t('pwa_android_title'))}</b><p class="dim sm pre">${esc(t('pwa_android_steps'))}</p><hr><b>📱 ${esc(t('pwa_ios_title'))}</b><p class="dim sm pre">${esc(t('pwa_ios_steps'))}</p></div><h3 class="sp">${esc(t('qr_title'))}</h3><div class="card pad ctr"><p class="dim sm">${esc(t('qr_body'))}</p><div class="qr" role="img" aria-label="QR code">${QR_SVG}</div><a class="dim sm" href="${APP_URL}" target="_blank" rel="noopener">${APP_URL}</a></div></main>`;
 V.rules=()=>`${bar(t('rules_title'),1)}<main class="pg"><div class="card pad"><p class="dim pre">${esc(t('rules_text'))}</p></div></main>`;
-V.credits=()=>`${bar(t('credits_title'),1)}<main class="pg"><div class="center col" style="min-height:0"><div class="trophy">▣</div><h2 class="logo sm2">RUDE CARDS</h2><p class="mut">${esc(t('credits_sub'))}</p></div>
+V.credits=()=>`${bar(t('credits_title'),1)}<main class="pg"><div class="center col" style="flex:none;overflow:visible;padding:8px 0 4px"><div class="trophy">▣</div><h2 class="logo sm2">RUDE CARDS</h2><p class="mut">${esc(t('credits_sub'))}</p></div>
 <div class="card pad"><h3 class="amb">⚖ ${esc(t('legal_title'))}</h3><p class="dim pre">${esc(t('legal_body'))}</p><a class="btn out" href="https://www.cardsagainsthumanity.com/" target="_blank" rel="noopener">${esc(t('visit_cah'))}</a></div>
 <div class="card pad"><h3 class="amb">✉ ${esc(t('contact_title'))}</h3><p class="dim">${esc(t('contact_body'))}</p><a class="btn out" href="mailto:fiorini.emanuele@outlook.com?subject=Rude%20Cards">${esc(t('send_email_btn'))}</a></div>
 <div class="card pad blue"><h3 class="ctr">☕ ${esc(t('support_title'))}</h3><p class="dim ctr">${esc(t('support_body'))}</p><a class="btn pp" href="https://paypal.me/emanuelepirupiru" target="_blank" rel="noopener">♥ ${esc(t('donate_paypal'))}</a></div></main>`;
@@ -185,9 +186,16 @@ $('#imp').addEventListener('change',async e=>{const f=e.target.files[0];e.target
   toast(t(ok?'deck_imported_success':'deck_import_error'),ok);render()});
 
 // Ventaglio di carte: tocca per selezionare, swipe verso l'alto (o doppio clic) per giocare
-function setSel(i){sel=sel===i?null:i;$$('.fc').forEach(el=>el.classList.toggle('sel',+el.dataset.i===sel));const h=$('#hint');if(h){h.textContent=t(sel!=null?'swipe_up_hint':'tap_card_hint');h.classList.toggle('amb',sel!=null)}}
-function launch(i){const el=$(`.fc[data-i="${i}"]`);if(!el||el.classList.contains('go'))return;el.classList.add('go');
-  setTimeout(()=>{sel=null;G.phase==='choosing'?submitCard(i):pickWinner(i)},250)}
+function setSel(i){sel=sel===i?null:i;$$('.fc:not(.fly)').forEach(el=>el.classList.toggle('sel',+el.dataset.i===sel));const h=$('#hint');if(h){h.textContent=t(sel!=null?'swipe_up_hint':'tap_card_hint');h.classList.toggle('amb',sel!=null)}}
+function launch(i){const el=$(`.fc[data-i="${i}"]`);if(!el||el.classList.contains('go'))return;
+  const r=el.getBoundingClientRect(),cl=el.cloneNode(true),cx=r.left+r.width/2,cy=r.top+r.height/2;
+  el.classList.add('go');cl.removeAttribute('data-i');cl.className='fc sel fly';
+  cl.style.cssText=`left:${cx-75}px;top:${cy-105}px;transform:scale(1.12)`;
+  document.body.append(cl);void cl.offsetWidth;
+  const rot=(Math.random()<.5?-1:1)*(12+Math.random()*14);
+  cl.style.transform=`translate(${(innerWidth/2-cx)*.6}px,${30-cy}px) rotate(${rot}deg) scale(.5)`;cl.style.opacity='0';
+  setTimeout(()=>{sel=null;G.phase==='choosing'?submitCard(i):pickWinner(i)},400);
+  setTimeout(()=>cl.remove(),650)}
 document.addEventListener('pointerdown',e=>{const f=e.target.closest('.fc');fi=f?+f.dataset.i:null;fy=e.clientY});
 document.addEventListener('pointermove',e=>{if(fi!==null&&fi===sel&&fy-e.clientY>40){const i=fi;fi=null;launch(i)}});
 document.addEventListener('pointerup',()=>{fi=null});
